@@ -156,19 +156,19 @@ window.PORTFOLIO_CONFIG = {
     },
     {
       id: "ai-pile-reporter",
-      company: "Pruksa Real Estate PCL",
-      period: "Jan 2016 – Dec 2024",
+      company: "Landy Home",
+      period: "Nov 2025 – Present",
       durationLabel: "75s Demo",
       title: {
         en: "AI Auto-Pile Test Reporter",
         th: "ระบบ AI สรุปรายงานทดสอบเสาเข็มอัตโนมัติ (AI Auto-Pile Test Reporter)",
       },
       summary: {
-        en: "Built an automated quality inspection reporting pipeline for residential developments — ingesting raw pile load test spreadsheets, validating anomalies against engineering specs, and generating standardised Word inspection reports.",
-        th: "พัฒนาระบบอัตโนมัติสำหรับจัดทำรายงานตรวจสอบคุณภาพเสาเข็ม อ่านไฟล์ข้อมูลทดสอบดิบ ตรวจสอบค่าผิดปกติเทียบเกณฑ์วิศวกรรม และสร้างรายงาน Word มาตรฐานพร้อมลงนามลดงานเอกสารซ้ำซ้อน",
+        en: "Built an automated quality inspection reporting pipeline at Landy Home — ingesting raw pile load test spreadsheets, validating anomalies against engineering specs, and generating standardised Word inspection reports.",
+        th: "พัฒนาระบบอัตโนมัติสำหรับจัดทำรายงานตรวจสอบคุณภาพเสาเข็มที่ Landy Home อ่านไฟล์ข้อมูลทดสอบดิบ ตรวจสอบค่าผิดปกติเทียบเกณฑ์วิศวกรรม และสร้างรายงาน Word มาตรฐานพร้อมลงนามลดงานเอกสารซ้ำซ้อน",
       },
       metrics: [
-        { en: "67 Projects Portfolio", th: "รองรับพอร์ต 67 โครงการ" },
+        { en: "Custom Homes (THB 5–100M)", th: "บ้านสั่งสร้าง (5–100 ล้านบาท)" },
         { en: "Standardised QA/QC", th: "มาตรฐาน QA/QC เดียวกันทั้งองค์กร" },
         { en: "Automated Inspection Reports", th: "ออกรายงานตรวจสอบอัตโนมัติ" },
       ],
@@ -340,8 +340,8 @@ window.PORTFOLIO_CONFIG = {
       period: "Nov 2025 – Present",
       sector: "residential",
       scope: {
-        en: "Raised precast share 60%→80%, halved design lead time (2 mo→1 mo) via Revit + AI automation & VE.",
-        th: "เพิ่มสัดส่วน Precast 60%→80% ลดเวลาออกแบบครึ่งหนึ่งด้วย Revit + AI และ Value Engineering",
+        en: "Raised precast share 60%→80%, halved design lead time (2 mo→1 mo) via Revit + AI automation, VE & AI Auto-Pile Test Reporter.",
+        th: "เพิ่มสัดส่วน Precast 60%→80% ลดเวลาออกแบบครึ่งหนึ่งด้วย Revit + AI, VE และพัฒนา AI Auto-Pile Test Reporter",
       },
     },
     {
@@ -351,8 +351,8 @@ window.PORTFOLIO_CONFIG = {
       period: "Jan 2016 – Dec 2024",
       sector: "residential",
       scope: {
-        en: "THB 40M precast savings, WSD→USD (≥5% cost cut), spring-pile foundations (13–15 tons), AI Auto-Pile Test Reporter.",
-        th: "คุม 67 โครงการ >5 หมื่นล้านบาท ประหยัด 40 ล้านบาท ปรับฐานราก Spring-Pile และสร้าง AI Auto-Pile Test Reporter",
+        en: "THB 40M precast savings, WSD→USD (≥5% cost cut), spring-pile foundations (13–15 tons), Standard Drawing & Calculation methods.",
+        th: "คุม 67 โครงการ >5 หมื่นล้านบาท ประหยัด 40 ล้านบาท ปรับฐานราก Spring-Pile และวางมาตรฐานแบบและรายการคำนวณ",
       },
     },
     {
@@ -705,14 +705,14 @@ window.PORTFOLIO_CONFIG = {
         en: [
           "Raised precast share of house structures from 60% to 80%, increasing in-house factory utilisation.",
           "Cut structural design lead time from 2 months to 1 month via standardised modules & automated drawing production.",
-          "Led automatic structural model & drawing generation in Revit supported by Python and AI workflows.",
+          "Led automatic structural model & drawing generation in Revit supported by Python and AI workflows, and developed an AI Auto-Pile Test Reporter to automate quality inspection reporting.",
           "Defined design productivity KPI (m²/person/month) for data-driven staffing & capacity planning.",
           "Applied concept-stage Value Engineering to reduce baseline structural cost across house types.",
         ],
         th: [
           "เพิ่มสัดส่วนโครงสร้าง Precast จาก 60% เป็น 80% เพิ่มอัตราการใช้กำลังผลิตโรงงานในเครือ",
           "ลดระยะเวลาออกแบบโครงสร้างจาก 2 เดือนเหลือ 1 เดือนด้วยระบบโมดูลมาตรฐานและระบบสร้างแบบอัตโนมัติ",
-          "นำทีมพัฒนาการสร้างโมเดลและแบบโครงสร้างใน Revit อัตโนมัติร่วมกับ Python และ AI Workflows",
+          "นำทีมพัฒนาการสร้างโมเดลและแบบโครงสร้างใน Revit อัตโนมัติร่วมกับ Python และ AI Workflows พร้อมพัฒนา AI Auto-Pile Test Reporter สำหรับรายงานตรวจคุณภาพเสาเข็มอัตโนมัติ",
           "กำหนดตัวชี้วัดผลิตภาพ (ตร.ม./คน/เดือน) เพื่อวางแผนกำลังคนและขีดความสามารถทีมด้วยข้อมูลจริง",
           "ประยุกต์ใช้ Value Engineering ตั้งแต่ขั้น Concept เพื่อลดต้นทุนโครงสร้างฐานของแบบบ้าน",
         ],
@@ -775,14 +775,14 @@ window.PORTFOLIO_CONFIG = {
           "Saved THB 40 million over 9 years by converting gates, clubhouses, and hardscape to fully precast structures.",
           "Shifted gates & clubhouses from Working Stress to Ultimate Strength Design, cutting material cost by at least 5%.",
           "Redesigned precast-house foundations using spring-pile analysis (13–15 tons/pile) and introduced dynamic load testing + hydraulic pile pressing.",
-          "Built Standard Drawing & Calculation methods, engineering policy specs, and the AI Auto-Pile Test Reporter.",
+          "Built Standard Drawing & Calculation methods and engineering policy specifications that standardised quality control across projects.",
         ],
         th: [
           "คุมงานวิศวกรรม 67 โครงการ มูลค่ารวมกว่า 50,000 ล้านบาท รับผิดชอบทั้งคุณภาพ เวลาส่งมอบ และมาตรฐานระบบงาน",
           "ประหยัดงบประมาณได้ 40 ล้านบาทตลอด 9 ปี จากการเปลี่ยนซุ้มทางเข้า คลับเฮาส์ และงานภายนอกเป็น Precast เต็มรูปแบบ",
           "เปลี่ยนเกณฑ์ออกแบบจาก WSD เป็น USD ลดต้นทุนวัสดุได้อย่างน้อย 5%",
           "ออกแบบฐานรากด้วย Spring-Pile Analysis (13–15 ตัน/ต้น) ร่วมกับ Dynamic Load Test และเสาเข็มกด Hydraulic",
-          "วางมาตรฐานแบบ/รายการคำนวณ และพัฒนา AI Auto-Pile Test Reporter สำหรับรายงานตรวจคุณภาพอัตโนมัติ",
+          "วางมาตรฐานแบบ/รายการคำนวณ และข้อกำหนดวิศวกรรมเพื่อคุมคุณภาพให้เป็นมาตรฐานเดียวกันทุกโครงการ",
         ],
       },
     },
