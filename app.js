@@ -171,6 +171,11 @@
         ? `<track kind="captions" src="${escapeHtml(project.captionsUrl)}" srclang="${currentLang}" default />`
         : "";
       const posterAttr = project.posterUrl ? `poster="${escapeHtml(project.posterUrl)}"` : "";
+      const videoSourceBadge = project.videoUrl.startsWith("https://")
+        ? dict.r2Badge
+        : currentLang === "th"
+        ? "วิดีโอ HD"
+        : "HD Video";
       return `
         <div class="media-pane">
           <div class="video-frame">
@@ -180,7 +185,7 @@
             </video>
           </div>
           <div class="speed-controls">
-            <span>${escapeHtml(dict.r2Badge)} • ${escapeHtml(project.durationLabel)}</span>
+            <span>${escapeHtml(videoSourceBadge)} • ${escapeHtml(project.durationLabel)}</span>
             <div class="speed-buttons" data-video-id="vid-${escapeHtml(project.id)}">
               <span style="align-self:center;">${escapeHtml(dict.speedLabel)}</span>
               <button type="button" class="speed-btn active" data-rate="1">1x</button>

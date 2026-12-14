@@ -84,6 +84,65 @@ window.PORTFOLIO_CONFIG = {
 
   projects: [
     {
+      id: "executive-ai-portfolio",
+      company: "Vorasut Limwuttigraijirat — Executive Showcase",
+      period: "2026 Portfolio",
+      durationLabel: "60s Video",
+      title: {
+        en: "Executive AI & Engineering Portfolio (60-Second Showcase)",
+        th: "วิดีโอพอร์ตโฟลิโอความสามารถด้าน AI และวิศวกรรม (60 วินาที)",
+      },
+      summary: {
+        en: "60-second executive video overview combining 25+ years of structural & project management leadership (115+ projects across 5 countries) with practical AI, Python, and Revit BIM automation workflows.",
+        th: "วิดีโอแนะนำความสามารถ 60 วินาที สรุปประสบการณ์บริหารงานวิศวกรรม 25+ ปี (115+ โครงการใน 5 ประเทศ) ผสานการใช้ AI, Python และ Revit BIM Automation เพื่อลดต้นทุนและเร่งเวลาส่งมอบจริง",
+      },
+      metrics: [
+        { en: "115+ Projects • 5 Countries", th: "115+ โครงการ • 5 ประเทศ" },
+        { en: "THB 50B+ & THB 40M Saved", th: "พอร์ต 5 หมื่นล้าน • ประหยัด 40 ล้าน" },
+        { en: "Revit + Python + AI", th: "Revit + Python + AI" },
+      ],
+      tools: ["Revit (BIM)", "Python", "Google Gemini Pro", "Claude Pro", "Precast & VE"],
+      videoType: "r2",
+      videoUrl: "./assets/Portfolio_Vorasut.mp4",
+      posterUrl: "./assets/Portfolio_Vorasut-poster.jpg",
+      captionsUrl: "",
+      streamIframeUrl: "",
+      architecture: [
+        {
+          step: "01",
+          name: { en: "Engineering Scale & Governance", th: "สเกลงานบริหารและมาตรฐานวิศวกรรม" },
+          detail: {
+            en: "Led 67 residential developments (>THB 50B) at Pruksa, PTT THB 100B pipeline, 2 Data Centers, and international power/nuclear projects.",
+            th: "คุมงาน 67 โครงการ (>5 หมื่นล้านบาท) ที่พฤกษา โครงการท่อก๊าซ ปตท. แสนล้าน Data Center 2 แห่ง และโรงไฟฟ้านิวเคลียร์/ต่างประเทศ",
+          },
+        },
+        {
+          step: "02",
+          name: { en: "Value Engineering & Precast", th: "Value Engineering และโครงสร้าง Precast" },
+          detail: {
+            en: "Saved THB 40M via precast transitions, shifted WSD → USD (≥5% material savings), and expanded Landy Home precast share from 60% to 80%.",
+            th: "ประหยัดงบ 40 ล้านบาทด้วย Precast ปรับมาตรฐาน WSD → USD ลดค่าวัสดุ ≥5% และขยายสัดส่วน Precast ที่ Landy Home จาก 60% เป็น 80%",
+          },
+        },
+        {
+          step: "03",
+          name: { en: "AI & BIM Production Automation", th: "ระบบอัตโนมัติ AI และ Revit BIM" },
+          detail: {
+            en: "Built Revit + Python + AI structural drawing automation (halving lead time 2 mo → 1 mo) and the AI Auto-Pile Test Reporter.",
+            th: "พัฒนาระบบ Revit + Python + AI ลดเวลาออกแบบจาก 2 เดือนเหลือ 1 เดือน และสร้าง AI Auto-Pile Test Reporter ออกรายงานตรวจเสาเข็มอัตโนมัติ",
+          },
+        },
+        {
+          step: "04",
+          name: { en: "Repeatable KPI Delivery", th: "การบริหารทีมด้วยตัวชี้วัดผลิตภาพ" },
+          detail: {
+            en: "Tracked structural output in m²/person/month so staffing, factory utilisation, and schedule delivery remain measurable.",
+            th: "วัดผลิตภาพงานออกแบบเป็น ตร.ม./คน/เดือน เพื่อวางแผนกำลังคนและกำลังผลิตโรงงานอย่างแม่นยำ",
+          },
+        },
+      ],
+    },
+    {
       id: "revit-bim-ai",
       company: "Landy Home",
       period: "Nov 2025 – Present",
