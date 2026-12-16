@@ -23,8 +23,8 @@ window.PORTFOLIO_CONFIG = {
     monogram: "VL",
     portraitUrl: "./assets/vorasut-portrait.jpg",
     title: {
-      en: "Engineering Manager | Construction & Project Management | Structural Engineering, Precast & AI Automation",
-      th: "ผู้จัดการฝ่ายวิศวกรรม | บริหารโครงการก่อสร้าง | วิศวกรรมโครงสร้าง พรีคาสท์ และระบบอัตโนมัติ AI",
+      en: "Engineering Manager | Construction & Project Management | Structural & Precast",
+      th: "ผู้จัดการฝ่ายวิศวกรรม | บริหารโครงการก่อสร้าง | วิศวกรรมโครงสร้างและพรีคาสท์",
     },
     licenseBadge: {
       en: "Licensed Professional Civil Engineer (Sor Yor 7886) • 25+ Years • 115+ Projects Across 5 Countries",
@@ -161,7 +161,7 @@ window.PORTFOLIO_CONFIG = {
         { en: "KPI: m² / person / month", th: "วัดผล: ตร.ม. / คน / เดือน" },
       ],
       tools: ["Revit (BIM)", "Python", "Google Gemini Pro", "Claude Pro", "Precast Modules"],
-      videoType: "placeholder",
+      videoType: "case-study",
       videoUrl: "",
       posterUrl: "",
       captionsUrl: "",
@@ -232,7 +232,7 @@ window.PORTFOLIO_CONFIG = {
         { en: "Automated Inspection Reports", th: "ออกรายงานตรวจสอบอัตโนมัติ" },
       ],
       tools: ["Python", "pandas", "openpyxl", "python-docx", "watchdog", "Google Gemini", "Claude"],
-      videoType: "placeholder",
+      videoType: "case-study",
       videoUrl: "",
       posterUrl: "",
       captionsUrl: "",
@@ -303,7 +303,7 @@ window.PORTFOLIO_CONFIG = {
         { en: "Pile Load: 13–15 tons", th: "คุมโหลดเสาเข็ม 13–15 ตัน" },
       ],
       tools: ["ETABS", "SAFE", "SAP2000", "Midas Gen/nGen", "Spring-Pile Analysis", "Value Engineering"],
-      videoType: "placeholder",
+      videoType: "case-study",
       videoUrl: "",
       posterUrl: "",
       captionsUrl: "",
@@ -778,7 +778,7 @@ window.PORTFOLIO_CONFIG = {
       },
     },
     {
-      role: { en: "Project Manager", th: "Project Manager" },
+      role: { en: "Project Manager (Fixed-Term Demolition Contract — Completed)", th: "Project Manager (สัญญาจ้างเฉพาะโครงการ — ปิดโครงการสำเร็จ)" },
       company: "AT Engineering",
       location: "Chonburi",
       period: "Mar 2025 – Oct 2025",
@@ -796,26 +796,6 @@ window.PORTFOLIO_CONFIG = {
           "บริหารโครงการรื้อถอนโรงไฟฟ้า Ratch Pathana Energy (ศรีราชา) ให้เสร็จตามแผน งบประมาณ และมาตรฐานความปลอดภัย",
           "ควบคุม Method Statement, ประเมินความเสี่ยง, Permit-to-Work, การกำจัดวัตถุอันตราย และประสานงานเจ้าของโครงการและหน่วยงานรัฐ",
           "บริหารการขายคืนเหล็กโครงสร้างและเครื่องจักรเพื่อเพิ่มมูลค่าผลตอบแทนรวมของโครงการ",
-        ],
-      },
-    },
-    {
-      role: { en: "Project Manager (Independent Projects)", th: "Project Manager (โครงการอิสระ)" },
-      company: "Data Center Facility Construction",
-      location: "Bangkok, Thailand",
-      period: "May 2023 – Oct 2024",
-      context: {
-        en: "Mission-critical Data Center facility delivery alongside executive engineering duties.",
-        th: "บริหารโครงการก่อสร้างศูนย์ข้อมูล (Data Center) ครบวงจร",
-      },
-      highlights: {
-        en: [
-          "Royal Thai Army, Security Command Data Center (May 2023 – Nov 2023) & Bangkok Metropolitan Administration Savings and Credit Cooperative Limited Data Center (May 2024 – Oct 2024).",
-          "Managed full lifecycle: planning, design, procurement, equipment installation, construction, client/vendor/contractor coordination, QA/QC, safety & risk compliance.",
-        ],
-        th: [
-          "ส่งมอบศูนย์ข้อมูล 2 แห่ง: กองบัญชาการรักษาความปลอดภัย กองทัพบก (พ.ค.–พ.ย. 2566) และสหกรณ์ออมทรัพย์กรุงเทพมหานคร จำกัด (พ.ค.–ต.ค. 2567)",
-          "รับผิดชอบครบทั้งวางแผน ออกแบบ จัดซื้อ ติดตั้งอุปกรณ์ ก่อสร้าง ประสานงานผู้รับเหมา/ผู้จำหน่าย และคุม QA/QC ความปลอดภัยตามกำหนดเวลาและงบประมาณ",
         ],
       },
     },
@@ -931,6 +911,32 @@ window.PORTFOLIO_CONFIG = {
         th: [
           "ออกแบบบ้านหรูพร้อมสระว่ายน้ำในตัวช่วงพาด 12 ม. (58×94 ม. เพชรบุรี), โรงงาน 80×200 ม. (16,000 ตร.ม. เพชรบุรี), บ้านคำนวณแรงแผ่นดินไหว (กาญจนบุรี), สำนักงาน 3 ชั้น + โรงงาน 2 ชั้น Siam Neo Label (ศรีนครินทร์)",
           "ออกแบบคอนโดมิเนียม กำแพงกันดิน ป้ายโฆษณา และระบบระบายน้ำ/บำบัดน้ำเสีย",
+        ],
+      },
+    },
+  ],
+
+  specialProjects: [
+    {
+      role: {
+        en: "Construction Supervision & Project Management (Advisory / Special Projects)",
+        th: "ที่ปรึกษาและบริหารควบคุมงานก่อสร้าง (โครงการพิเศษ)",
+      },
+      company: "Data Center Facility Construction",
+      location: "Bangkok, Thailand",
+      period: "2023 – 2024 (Project-Based)",
+      context: {
+        en: "Delivered alongside full-time executive engineering duties.",
+        th: "โครงการควบคุมงานก่อสร้างเฉพาะทาง (แยกจากงานประจำ)",
+      },
+      highlights: {
+        en: [
+          "Royal Thai Army, Security Command Data Center & Bangkok Metropolitan Administration Savings and Credit Cooperative Limited Data Center.",
+          "Managed planning, design coordination, procurement, equipment installation, contractor oversight, QA/QC, and safety handover.",
+        ],
+        th: [
+          "ศูนย์ข้อมูล 2 แห่ง: กองบัญชาการรักษาความปลอดภัย กองทัพบก และสหกรณ์ออมทรัพย์กรุงเทพมหานคร จำกัด",
+          "บริหารครบทั้งวางแผน ประสานแบบ จัดซื้อ ติดตั้งอุปกรณ์ ควบคุมผู้รับเหมา QA/QC และส่งมอบมาตรฐานความปลอดภัย",
         ],
       },
     },

@@ -17,9 +17,10 @@
       ctaDemos: "Watch AI Demos",
       ctaResume: "Resume (PDF)",
       demosEyebrow: "PRODUCTION AI & ENGINEERING WORKFLOWS",
-      demosTitle: "Executive Demo Showcase",
+      demosTitle: "Executive Video & Case Studies",
       demosDesc:
-        "Concise 60–90 second walkthroughs demonstrating measurable engineering impact, system architecture, and quality guardrails.",
+        "Featured 60-second executive video walkthrough paired with key engineering and automation case studies showing measurable impact and system architecture.",
+      caseStudyBadge: "EXECUTIVE CASE STUDY",
       catalogEyebrow: "COMPLETE PORTFOLIO ACROSS 5 COUNTRIES",
       catalogTitle: "Landmark Project Catalogue (115+ Delivered)",
       catalogDesc:
@@ -45,10 +46,9 @@
       speedLabel: "Playback Speed:",
       r2Badge: "Cloudflare R2 Stream",
       streamBadge: "Cloudflare Stream",
-      placeholderTag: "DEMO SLOT • READY FOR R2 / STREAM",
-      placeholderNotePrefix: "Set videoType to \"r2\" or \"stream\" in data/projects.js (",
       copiedToast: "Email copied to clipboard: ",
       portraitMeta: "Sor Yor 7886 • 25+ Years • 115+ Projects",
+      specialHeading: "Selected Advisory & Special Projects (Construction Supervision)",
     },
     th: {
       navDemos: "ผลงานวิดีโอ AI",
@@ -61,9 +61,10 @@
       ctaDemos: "ดูวิดีโอเดโม AI",
       ctaResume: "เรซูเม่ (PDF)",
       demosEyebrow: "ระบบ AI และเวิร์กโฟลว์วิศวกรรมที่ใช้งานจริง",
-      demosTitle: "คลังวิดีโอเดโมผลงาน (60–90 วินาที)",
+      demosTitle: "วิดีโอพอร์ตโฟลิโอและกรณีศึกษาสำคัญ",
       demosDesc:
-        "คลิปสาธิตแบบกระชับ แสดงผลลัพธ์ทางธุรกิจ โครงสร้างระบบ (System Architecture) และจุดตรวจสอบคุณภาพทางวิศวกรรม",
+        "วิดีโอแนะนำผลงาน 60 วินาที พร้อมสรุปกรณีศึกษาด้านวิศวกรรมและระบบอัตโนมัติ (System Architecture) ที่วัดผลได้จริง",
+      caseStudyBadge: "กรณีศึกษาผลงาน",
       catalogEyebrow: "ผลงานครอบคลุม 5 ประเทศทั่วโลก",
       catalogTitle: "คลังโครงการสำคัญทั้งหมด (115+ โครงการ)",
       catalogDesc:
@@ -89,10 +90,9 @@
       speedLabel: "ความเร็วเล่นซ้ำ:",
       r2Badge: "Cloudflare R2",
       streamBadge: "Cloudflare Stream",
-      placeholderTag: "ช่องวิดีโอเดโม • พร้อมเชื่อมต่อ R2 / Stream",
-      placeholderNotePrefix: "เปลี่ยน videoType เป็น \"r2\" หรือ \"stream\" ใน data/projects.js (",
       copiedToast: "คัดลอกอีเมลแล้ว: ",
       portraitMeta: "สย. 7886 • ประสบการณ์ 25+ ปี • 115+ โครงการ",
+      specialHeading: "โครงการที่ปรึกษาและคุมงานก่อสร้างพิเศษ (แยกจากงานประจำ)",
     },
   };
 
@@ -237,60 +237,87 @@
 
   function renderProjects() {
     const dict = UI_STRINGS[currentLang];
-    const container = document.getElementById("projects-container");
+    const videoContainer = document.getElementById("projects-container");
+    const caseContainer = document.getElementById("case-studies-container");
 
-    container.innerHTML = cfg.projects
-      .map((project) => {
-        const metricsHtml = project.metrics
-          .map((m) => `<span class="metric-chip">${escapeHtml(t(m))}</span>`)
-          .join("");
-        const toolsHtml = project.tools
-          .map((tool) => `<span class="tool-tag">${escapeHtml(tool)}</span>`)
-          .join("");
-        const archHtml = project.architecture
-          .map(
-            (step) => `
-            <div class="arch-step">
-              <span class="arch-num">${escapeHtml(step.step)}</span>
-              <div>
-                <strong>${escapeHtml(t(step.name))}</strong>
-                <p>${escapeHtml(t(step.detail))}</p>
-              </div>
-            </div>`
-          )
-          .join("");
-
-        return `
-          <article class="project-card">
-            ${renderMediaPane(project)}
-            <div class="project-body">
-              <div>
-                <div class="project-meta">
-                  <span>${escapeHtml(project.company)}</span>
-                  <span class="dot">•</span>
-                  <span>${escapeHtml(project.period)}</span>
-                </div>
-                <h3>${escapeHtml(t(project.title))}</h3>
-                <p class="project-summary">${escapeHtml(t(project.summary))}</p>
-                <div class="metric-chips">${metricsHtml}</div>
-                <div class="tool-tags">${toolsHtml}</div>
-              </div>
-
-              <div>
-                <button type="button" class="arch-toggle" aria-expanded="false" data-target="arch-${escapeHtml(project.id)}">
-                  <span>${escapeHtml(dict.archToggleOpen)}</span>
-                  <span aria-hidden="true">+</span>
-                </button>
-                <div class="arch-panel" id="arch-${escapeHtml(project.id)}" hidden>
-                  ${archHtml}
-                </div>
-              </div>
+    const buildCardDetails = (project, isCaseStudy) => {
+      const metricsHtml = project.metrics
+        .map((m) => `<span class="metric-chip">${escapeHtml(t(m))}</span>`)
+        .join("");
+      const toolsHtml = project.tools
+        .map((tool) => `<span class="tool-tag">${escapeHtml(tool)}</span>`)
+        .join("");
+      const archHtml = project.architecture
+        .map(
+          (step) => `
+          <div class="arch-step">
+            <span class="arch-num">${escapeHtml(step.step)}</span>
+            <div>
+              <strong>${escapeHtml(t(step.name))}</strong>
+              <p>${escapeHtml(t(step.detail))}</p>
             </div>
-          </article>`;
-      })
+          </div>`
+        )
+        .join("");
+
+      const badgeHtml = isCaseStudy
+        ? `<span class="case-study-badge">${escapeHtml(dict.caseStudyBadge)}</span>`
+        : "";
+
+      return `
+        <div class="project-body">
+          <div>
+            ${badgeHtml}
+            <div class="project-meta">
+              <span>${escapeHtml(project.company)}</span>
+              <span class="dot">•</span>
+              <span>${escapeHtml(project.period)}</span>
+            </div>
+            <h3>${escapeHtml(t(project.title))}</h3>
+            <p class="project-summary">${escapeHtml(t(project.summary))}</p>
+            <div class="metric-chips">${metricsHtml}</div>
+            <div class="tool-tags">${toolsHtml}</div>
+          </div>
+
+          <div>
+            <button type="button" class="arch-toggle" aria-expanded="false" data-target="arch-${escapeHtml(project.id)}">
+              <span>${escapeHtml(dict.archToggleOpen)}</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="arch-panel" id="arch-${escapeHtml(project.id)}" hidden>
+              ${archHtml}
+            </div>
+          </div>
+        </div>`;
+    };
+
+    const videoProjects = cfg.projects.filter(
+      (p) => (p.videoType === "r2" && p.videoUrl) || (p.videoType === "stream" && p.streamIframeUrl)
+    );
+    const caseProjects = cfg.projects.filter((p) => !videoProjects.includes(p));
+
+    videoContainer.innerHTML = videoProjects
+      .map(
+        (project) => `
+        <article class="project-card">
+          ${renderMediaPane(project)}
+          ${buildCardDetails(project, false)}
+        </article>`
+      )
       .join("");
 
-    container.querySelectorAll(".speed-buttons").forEach((group) => {
+    if (caseContainer) {
+      caseContainer.innerHTML = caseProjects
+        .map(
+          (project) => `
+          <article class="case-study-card">
+            ${buildCardDetails(project, true)}
+          </article>`
+        )
+        .join("");
+    }
+
+    document.querySelectorAll("#demos .speed-buttons").forEach((group) => {
       const videoId = group.getAttribute("data-video-id");
       const videoEl = document.getElementById(videoId);
       if (!videoEl) return;
@@ -304,7 +331,7 @@
       });
     });
 
-    container.querySelectorAll(".arch-toggle").forEach((btn) => {
+    document.querySelectorAll("#demos .arch-toggle").forEach((btn) => {
       btn.addEventListener("click", () => {
         const panelId = btn.getAttribute("data-target");
         const panel = document.getElementById(panelId);
@@ -373,6 +400,7 @@
   }
 
   function renderExperience() {
+    const dict = UI_STRINGS[currentLang];
     const container = document.getElementById("experience-container");
     container.innerHTML = cfg.experience
       .map((item) => {
@@ -390,6 +418,29 @@
           </article>`;
       })
       .join("");
+
+    const specialEl = document.getElementById("special-projects-container");
+    const specials = cfg.specialProjects || [];
+    if (specialEl && specials.length) {
+      specialEl.innerHTML = `
+        <h3 class="special-projects-title">${escapeHtml(dict.specialHeading)}</h3>
+        ${specials
+          .map((item) => {
+            const bullets = (item.highlights[currentLang] || item.highlights.en || [])
+              .map((line) => `<li>${escapeHtml(line)}</li>`)
+              .join("");
+            return `
+              <article class="timeline-item special-item">
+                <div class="timeline-head">
+                  <h3>${escapeHtml(t(item.role))} — ${escapeHtml(item.company)} (${escapeHtml(item.location)})</h3>
+                  <span class="timeline-period">${escapeHtml(item.period)}</span>
+                </div>
+                <p class="timeline-context">${escapeHtml(t(item.context))}</p>
+                <ul class="timeline-list">${bullets}</ul>
+              </article>`;
+          })
+          .join("")}`;
+    }
   }
 
   function renderCompetenciesAndTools() {
